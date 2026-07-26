@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1647
+slug  : the-kuramoto
+seal  : 662ffef8ea8eb2d0f1bea401bcb2d35e2ce433dbf5b4ddd34398fc20898484b5
+prev  : a75b4b148700abc67b76be0e9814bf62aadc97f031b35fce52f42ed07bc02b4f
+link  : 161bc477092f197a033e61e60e28da3779e562f122393bfc89e2841281b5b46c
+head  : 206453bba1723c336baaadc3f2513844eb73c2b4ce54a9287cc8ebcc825ad9f7
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
